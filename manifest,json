@@ -1,0 +1,24 @@
+{
+  "name": "PW Prayas XP Tracker",
+  "short_name": "Prayas XP",
+  "description": "Drop Year XP Tracker, DPPs & Modules Library, and Mock Logger",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0E14",
+  "theme_color": "#0B0E14",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
